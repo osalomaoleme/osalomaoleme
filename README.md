@@ -34,7 +34,7 @@ Nos projetos que desenvolvo a partir de problemas reais, minha atuação princip
 
 ## Projetos
 
-### Análise de Inventário — 15 lojas e Centro de Distribuição
+### Sistema Análise de Estoque e Inventário — 15 lojas e Centro de Distribuição
 
 Sistema web interno concebido para consolidar inventário, notas fiscais, vendas e quebras, apoiar a auditoria de divergências e identificar itens sem giro, possíveis transferências e extravios. O projeto trata mais de 1,5 milhão de registros provenientes de exportações do ERP.
 
