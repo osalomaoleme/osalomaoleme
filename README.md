@@ -40,6 +40,18 @@ Sistema web interno concebido para consolidar inventário, notas fiscais, vendas
 
 `FastAPI` `SQLite` `pandas`
 
+### Estoque de Troca — Delta Supermercados
+
+Sistema interno concebido para controlar produtos destinados à troca/devolução com fornecedores, com estoque de troca, fornecedores a receber, notas fiscais de devolução, dashboard, cadastro de usuários e controle de acesso por perfil (RBAC).
+
+`FastAPI` `MySQL` `HTML` `CSS` `JavaScript`
+
+### Controle de Promotores — Delta Supermercados
+
+Sistema interno concebido para cadastrar e acompanhar promotores nas lojas, com formulário de registro, dashboards operacional e gerencial, gestão de lojas, fiscais e duplicidades, cadastro de usuários e controle de acesso por perfil (RBAC), substituindo planilhas paralelas.
+
+`FastAPI` `MySQL` `HTML` `CSS` `JavaScript`
+
 ### DataCerta — controle de validades para o varejo
 
 Sistema web/PWA concebido a partir da rotina de prevenção de perdas para controlar produtos próximos do vencimento. Reúne cadastro de produtos, lojas e locais, coleta em loja e depósito, alertas e notificações, dashboard, registro de perdas, preços por loja e áreas de acesso para usuários e administração.
