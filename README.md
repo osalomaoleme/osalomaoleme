@@ -40,13 +40,13 @@ Sistema web interno concebido para consolidar inventário, notas fiscais, vendas
 
 `FastAPI` `SQLite` `pandas`
 
-### Estoque de Troca — Delta Supermercados
+### Sistema Análise de Troca de Produtos
 
 Sistema interno concebido para controlar produtos destinados à troca/devolução com fornecedores, com estoque de troca, fornecedores a receber, notas fiscais de devolução, dashboard, cadastro de usuários e controle de acesso por perfil (RBAC).
 
 `FastAPI` `MySQL` `HTML` `CSS` `JavaScript`
 
-### Controle de Promotores — Delta Supermercados
+### Controle de Promotores
 
 Sistema interno concebido para cadastrar e acompanhar promotores nas lojas, com formulário de registro, dashboards operacional e gerencial, gestão de lojas, fiscais e duplicidades, cadastro de usuários e controle de acesso por perfil (RBAC), substituindo planilhas paralelas.
 
