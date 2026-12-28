@@ -1,54 +1,67 @@
-# Olá, eu sou o Salomão Leme
+# Salomão Leme
 
-**Desenvolvedor Backend Júnior em Python** · Estudante de **Análise e Desenvolvimento de Sistemas (Gran Faculdade)** · Piracicaba, SP
+**Analista de Sistemas e Suporte Júnior | Dados, ERP e automação de processos**
+
+Piracicaba, SP · Estudante de Análise e Desenvolvimento de Sistemas (Gran Faculdade)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/osalomaoleme)
-[![Gmail](https://img.shields.io/badge/salomaoleme.bt@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salomaoleme.bt@gmail.com)
+[![Gmail](https://img.shields.io/badge/salomao.leme96@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salomao.leme96@gmail.com)
 
 ---
 
-### Sobre mim
+## Sobre mim
 
-- Em transição direcionada para **Desenvolvimento Backend com Python**, unindo a graduação em **ADS** com quase **5 anos de experiência corporativa** em operações, estoque e conciliação de dados no varejo (Delta Supermercados).
-- Experiência real em levantamento de regras de negócio, conciliação físico × ERP (Totvs Varejo), auditoria de bases de dados e automação de processos.
-- Atualmente aprofundando fundamentos de engenharia de software na prática — lógica, modularização em Python, manipulação de arquivos, CLI, APIs REST com **FastAPI** e bancos relacionais (**SQL / SQLite**).
-- Aberto a oportunidades como **Desenvolvedor Backend Júnior** (Presencial em Piracicaba/região, Híbrido ou Remoto).
+Trabalhei por quase cinco anos no varejo supermercadista, com progressão interna de Operador de Caixa a Analista de Estoque. Como analista, atuei com 15 lojas e Centro de Distribuição, usando o ERP TOTVS Linha Consinco para investigar divergências entre estoque físico, notas fiscais e sistema, acompanhar perdas e validades, produzir relatórios e indicadores e apoiar lojas e áreas de negócio na resolução de problemas operacionais.
 
----
+Hoje direciono essa experiência para tecnologia, com foco em sistemas, suporte a usuários, dados e automação. Curso Análise e Desenvolvimento de Sistemas, com conclusão prevista para abril de 2028, e aprofundo Python e SQL desde os fundamentos para ganhar autonomia em sintaxe, depuração e construção de soluções.
 
-### Tecnologias e Ferramentas
-
-**Backend & Linguagens**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Ecossistema, Dados & CLI**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+Nos projetos que desenvolvo a partir de problemas reais, minha atuação principal está na concepção da solução, definição de regras de negócio, desenho de fluxos e tabelas, testes e validação do comportamento. A implementação tem sido assistida por IA enquanto construo minha base própria de programação.
 
 ---
 
-### Projetos em Destaque
+## Competências
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **Transcrição Local** *(Em desenvolvimento)* | Pipeline modular open-source em Python para extração de áudio (`FFmpeg`/`subprocess`), leitura WAV (`wave` + `numpy`) e transcrição 100% local com GPU Vulkan/CPU (`transcribe_cpp`). Próximas etapas: Silero VAD, API REST em FastAPI e SQLite. | `Python` `uv` `FFmpeg` `NumPy` `FastAPI` `SQLite` |
-| **Sistema de Análise de Inventário (15 Lojas + CD)** | Intranet interna integrando +1,5 milhão de registros (inventário, NFs, vendas e quebras) para auditoria de divergências, itens sem giro, sugestão de transferências e rastreio de extravios. | `Python` `FastAPI` `SQLite` `Pandas` `RBAC` |
-| **Cortes Canal & Lógica Py** | Automação de recorte e legendagem de vídeos configurável via JSON (`Cortes Canal`) e aplicativo Android de treino de lógica em Python (`Lógica Py`) com 300 exercícios validados por script Python. | `Python` `FastAPI` `FFmpeg` `JSON` |
-| **[Desafio DIO — Sistema Bancário](https://github.com/osalomaoleme/desafio_dio)** | Modelagem de sistema bancário em Python aplicando Programação Orientada a Objetos (POO). | `Python` `POO` |
+- ERP TOTVS Linha Consinco
+- Inventário, divergências, perdas, validades e controle de estoque
+- Relatórios, indicadores e análise operacional
+- Suporte a usuários e interface entre operação e sistema
+- Excel e Google Planilhas
+- SQL: filtros, agregações, `GROUP BY`, `HAVING`, `JOIN` e ordenação
+- Python: fundamentos em aprofundamento
+- Git e GitHub
 
 ---
 
-### Formação
+## Projetos
 
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Gran Faculdade *(Cursando)*
-- **Formação Python Fundamentals** — DIO *(Concluído)*
-- **Lógica de Programação** — DIO *(Concluído)*
+### Análise de Inventário — 15 lojas e Centro de Distribuição
+
+Sistema web interno concebido para consolidar inventário, notas fiscais, vendas e quebras, apoiar a auditoria de divergências e identificar itens sem giro, possíveis transferências e extravios. O projeto trata mais de 1,5 milhão de registros provenientes de exportações do ERP.
+
+`FastAPI` `SQLite` `pandas`
+
+### Compasso Literário
+
+Planejador anual de leituras em formato web/PWA, criado para organizar metas, registros e acompanhamento de leitura.
+
+`React` `TypeScript` `Supabase`
+
+### [Site do artista Emici Heli](https://emici.web.app/)
+
+Site de apresentação do artista Emici Heli, com destaque para o lançamento da mixtape *EH!*, tracklist, discografia, trajetória e galeria visual. O código-fonte não é público a pedido do artista.
+
+---
+
+## Formação
+
+- **Análise e Desenvolvimento de Sistemas** — Gran Faculdade, cursando, conclusão prevista para abril de 2028
+- **Python Fundamentals** — DIO, concluído
+- **Lógica de Programação** — DIO, concluído
+- **Google Planilhas Avançado** — certificado
+
+---
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/osalomaoleme](https://br.linkedin.com/in/osalomaoleme)
+- E-mail: [salomao.leme96@gmail.com](mailto:salomao.leme96@gmail.com)
