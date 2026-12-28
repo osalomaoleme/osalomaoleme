@@ -40,9 +40,15 @@ Sistema web interno concebido para consolidar inventário, notas fiscais, vendas
 
 `FastAPI` `SQLite` `pandas`
 
-### Compasso Literário
+### DataCerta — controle de validades para o varejo
 
-Planejador anual de leituras em formato web/PWA, criado para organizar metas, registros e acompanhamento de leitura.
+Sistema web/PWA concebido a partir da rotina de prevenção de perdas para controlar produtos próximos do vencimento. Reúne cadastro de produtos, lojas e locais, coleta em loja e depósito, alertas e notificações, dashboard, registro de perdas, preços por loja e áreas de acesso para usuários e administração.
+
+`HTML` `CSS` `JavaScript` `Supabase` `Vercel`
+
+### [Compasso Literário](https://www.compassoliterario.com.br)
+
+Planejador anual de leituras em formato web/PWA, criado para organizar metas, registros e acompanhamento de leitura. Visite: [www.compassoliterario.com.br](https://www.compassoliterario.com.br)
 
 `React` `TypeScript` `Supabase`
 
