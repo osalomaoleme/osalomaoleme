@@ -98,7 +98,7 @@ Sistema interno concebido para cadastrar e acompanhar promotores nas lojas, com 
 
 - Portfólio: [osalomaoleme.github.io](https://osalomaoleme.github.io/)
 - Links: [osalomaoleme.github.io/links](https://osalomaoleme.github.io/links)
-- WhatsApp: [(19) 99163-8080](https://wa.me/5519991638080)
+- WhatsApp: [Projetos e orçamentos](https://wa.me/5519991638080)
 - Instagram: [@salomao.leme](https://www.instagram.com/salomao.leme/)
 - LinkedIn: [linkedin.com/in/osalomaoleme](https://www.linkedin.com/in/osalomaoleme)
 - E-mail: [salomao.leme96@gmail.com](mailto:salomao.leme96@gmail.com)
